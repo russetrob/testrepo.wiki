@@ -8,4 +8,5 @@ Does [[This work]] \
 
 And the [Gitlab style][] link doesn't work.
 
-Summay Gitlab uses `[Gitlab style][]` links Githud use `[[mediawiki style links]]`
+Summary:
+* Gitlab uses `[Gitlab style][]` links Github use `[[Mediawiki style links]]`
