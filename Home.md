@@ -8,7 +8,13 @@ Does [[This work]] \
 
 And the [Gitlab style][] link doesn't work.
 
-Summary:
-* Gitlab uses `[Gitlab style][]` links Github use `[[Mediawiki style links]]`
-What next:
+What about naked urls  https://github.com/  and <https://github.com/>
+Source:
+
+     What about naked urls  https://github.com/  and <https://github.com/>
+
+Summary: 
+* Gitlab uses `[Gitlab style][]` links Github use `[[Mediawiki style links]]` 
+
+What next: 
 * Does Mermaid work in github?
