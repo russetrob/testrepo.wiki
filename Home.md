@@ -24,3 +24,9 @@ What next:
 * Make a blog using Jekyll
   https://github.com/barryclark/jekyll-now#quick-start
 * Choose whether to use jekyll for personal wiki, or other.
+  * This page looks good: https://tianqi.name/jekyll-TeXt-theme/docs/en/quick-start \
+    It provides the following:
+    * Mathjax inline generation.
+    * Mermaid inline generation. 
+  * Not perfect as is rendered in-line in browser.
+  * Ideally, want to generate pages that are fully static.... and have option of generating dynamic.
