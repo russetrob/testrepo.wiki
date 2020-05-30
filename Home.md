@@ -17,4 +17,5 @@ Summary:
 * Gitlab uses `[Gitlab style][]` links Github use `[[Mediawiki style links]]` 
 
 What next: 
-* Does Mermaid work in github?
+* Does Mermaid work in github? \
+  Not native: https://github.com/mermaid-js/mermaid/blob/develop/docs/integrations.md
