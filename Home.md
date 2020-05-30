@@ -30,3 +30,4 @@ What next:
     * Mermaid inline generation. 
   * Not perfect as is rendered in-line in browser.
   * Ideally, want to generate pages that are fully static.... and have option of generating dynamic.
+  * Here are kind of issues might get.
