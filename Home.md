@@ -19,3 +19,8 @@ Summary:
 What next: 
 * Does Mermaid work in github? \
   Not native: https://github.com/mermaid-js/mermaid/blob/develop/docs/integrations.md
+* Try gollum \
+  https://github.com/gollum/gollum
+* Make a blog using Jekyll
+  https://github.com/barryclark/jekyll-now#quick-start
+* Choose whether to use jekyll for personal wiki, or other.
