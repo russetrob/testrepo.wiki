@@ -5,3 +5,7 @@ Welcome to the testrepo wiki!
 
 Does [[This work]] \
 &nbsp;&nbsp;Yes, much better
+
+And the [Gitlab style][] link doesn't work.
+
+Summay Gitlab uses `[Gitlab style][]` links Githud use `[[mediawiki style links]]`
